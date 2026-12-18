@@ -1,0 +1,11 @@
+{
+ "1": "clear water",
+ "2": "turbid or colored water",
+ "3": "saline or pink water",
+ "4": "shallow water",
+ "10": "salt crust",
+ "11": "reeds",
+ "12": "ice or snow",
+ "0": "land excluded from water (islands)",
+ "255": "uncertain"
+}

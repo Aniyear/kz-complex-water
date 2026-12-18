@@ -1,0 +1,23 @@
+{
+  "title": "KZ Complex Water v1.0: hand-labeled Sentinel-2 patches of complex water bodies in Kazakhstan",
+  "upload_type": "dataset",
+  "version": "1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "description": "<p>Hand-labeled Sentinel-2 patches of complex water bodies in Kazakhstan: saline and pink lakes, salt flats, reed belts, rice paddies, a canal, narrow rivers and mountain lakes. 39 patches of 16 water bodies with 297 polygons in seven surface classes (clear, turbid or colored, saline or pink and shallow water; salt crust; reeds; ice or snow) and two service classes (land excluded from water, uncertain).</p><p>Each patch is 128 x 128 pixels at 10 m with bands B02, B03, B04, B08, B11 and B12 (Level-2A surface reflectance from the Earth Search catalog; B11 and B12 bilinearly resampled from 20 m). Labels are GeoJSON polygons drawn by one annotator in QGIS on the image of the same date, frozen before any method was evaluated. Subsets: main test (11 objects, 23 patches, 2024), independent test (5 objects, 5 patches, 2024) and 11 additional patches of the main objects from 2023. See README.md for the labeling rules and the binary water definition.</p><p>Contains modified Copernicus Sentinel data (2023-2024).</p>",
+  "creators": [
+    {
+      "name": "Baibossyn, Aniyar",
+      "affiliation": "Astana IT University",
+      "orcid": "0009-0000-7061-0881"
+    }
+  ],
+  "keywords": [
+    "Sentinel-2",
+    "water body segmentation",
+    "remote sensing",
+    "Kazakhstan",
+    "saline lakes"
+  ]
+}
